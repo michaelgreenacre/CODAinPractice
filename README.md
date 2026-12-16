@@ -182,3 +182,8 @@ transformations in compositional data analysis"***, by Michael Greenacre (2024).
   **ARTICLE:** ***"Amalgamations in a hierarchy as a way of variable selection in compositional data analysis"***, by Michael Greenacre and Martin Graeve (2027). 
 
 **FattyAcids.txt**: dataset of fatty acid data
+
+  \
+  **VIGNETTE:** ***"New easyCODA version, published simultaneously with the second edition of Compositional Data Analysis in Practice "***, by Michael Greenacre. 
+
+**easyCODA_vignette.pdf**: compact description of easyCODA package, with code
